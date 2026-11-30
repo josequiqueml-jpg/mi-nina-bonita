@@ -86,5 +86,9 @@ window.COSAS = [
   {
     "fecha": "2026-11-30",
     "texto": "Amo tu manera de proteger a quienes amas"
+  },
+  {
+    "fecha": "2026-11-30",
+    "texto": "Tu objetividad en todo"
   }
 ];
