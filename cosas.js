@@ -90,5 +90,9 @@ window.COSAS = [
   {
     "fecha": "2026-11-30",
     "texto": "Tu objetividad en todo"
+  },
+  {
+    "fecha": "2026-11-30",
+    "texto": "La madurez en tus decisiones"
   }
 ];
