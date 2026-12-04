@@ -98,5 +98,9 @@ window.COSAS = [
   {
     "fecha": "2026-11-30",
     "texto": "Que siempre eres atenta"
+  },
+  {
+    "fecha": "2026-12-04",
+    "texto": "Que siempre haces espacio para verme"
   }
 ];
