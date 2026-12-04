@@ -110,5 +110,9 @@ window.COSAS = [
   {
     "fecha": "2026-12-04",
     "texto": "el como inspiras a los demas a superarse"
+  },
+  {
+    "fecha": "2026-12-04",
+    "texto": "Amo que siempre puedas ponerte como prioridad y buscar tu bienestar"
   }
 ];
