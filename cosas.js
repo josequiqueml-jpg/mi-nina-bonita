@@ -106,5 +106,9 @@ window.COSAS = [
   {
     "fecha": "2026-12-04",
     "texto": "Todas tus formas de amar"
+  },
+  {
+    "fecha": "2026-12-04",
+    "texto": "el como inspiras a los demas a superarse"
   }
 ];
