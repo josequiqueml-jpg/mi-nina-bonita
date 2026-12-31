@@ -150,5 +150,9 @@ window.COSAS = [
   {
     "fecha": "2026-12-30",
     "texto": "Amo ese mensaje de buenos dias que me alegra la existencia"
+  },
+  {
+    "fecha": "2026-12-30",
+    "texto": "Amo que siempre encuentro la calma contigo"
   }
 ];
