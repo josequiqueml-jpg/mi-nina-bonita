@@ -126,5 +126,9 @@ window.COSAS = [
   {
     "fecha": "2026-12-14",
     "texto": "Amo tus esfuerzos por expresarme lo que te duele en lugar de guardartelo"
+  },
+  {
+    "fecha": "2026-12-30",
+    "texto": "Que estas bien guapa  y me encantas y me vuelves loco y que no me imagino una vida sin ti y que eres perfecta y que eres mi tipo de pies a cabeza y asi mua mua mua mua mua mua"
   }
 ];
