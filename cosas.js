@@ -142,5 +142,9 @@ window.COSAS = [
   {
     "fecha": "2026-12-30",
     "texto": "Amo que me permitas pertenecer a tu mundo, como tus gustos y asi JSAJAJS"
+  },
+  {
+    "fecha": "2026-12-30",
+    "texto": "Amo el año tan maravilloso que me diste"
   }
 ];
