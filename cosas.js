@@ -166,5 +166,9 @@ window.COSAS = [
   {
     "fecha": "2026-12-30",
     "texto": "Amo cuando bailas frente a mi"
+  },
+  {
+    "fecha": "2026-12-30",
+    "texto": "Amo esa luz que irradias siempre al tenerte cerca"
   }
 ];
