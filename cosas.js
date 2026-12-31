@@ -158,5 +158,9 @@ window.COSAS = [
   {
     "fecha": "2026-12-30",
     "texto": "Amo amarte"
+  },
+  {
+    "fecha": "2026-12-30",
+    "texto": "Amo tu voz al cantar, reir, platicar, siempre"
   }
 ];
